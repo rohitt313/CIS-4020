@@ -1,0 +1,5 @@
+# Disclosure of Generative AI Use
+
+We used Cursor and ChatGPT as assistants throughout this project. Their contributions included helping write and debug code; explaining and refreshing terms and concepts; participating in discussions about data cleaning, exploratory data analysis, feature engineering, model selection, hyperparameter tuning, evaluation, and interpretation of results; and assisting with the writing, organization, formatting, and revision of the notebook, report, presentation, and supporting repository files.
+
+This assistance involved an ongoing dialogue in which we proposed ideas, questioned suggestions, and directed revisions. We actively facilitated these discussions and reviewed the generated code, content, and results. Decisions about the methodology, interpretation of results, and organization of the deliverables were made by the project members rather than delegated to AI. We understand the work we contributed to the project and remain responsible for its analysis, assumptions, and conclusions.
